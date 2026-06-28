@@ -87,3 +87,13 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/sprites/
+    - assets/audio/
+    - assets/backgrounds/
+    - assets/icons/
